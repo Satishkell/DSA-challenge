@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/Satishkell/DSA-challenge/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/Satishkell/DSA-challenge/tree/master/0075-sort-colors) |
 | [0229-majority-element-ii](https://github.com/Satishkell/DSA-challenge/tree/master/0229-majority-element-ii) |
+| [0645-set-mismatch](https://github.com/Satishkell/DSA-challenge/tree/master/0645-set-mismatch) |
 ## Two Pointers
 |  |
 | ------- |
@@ -18,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0075-sort-colors](https://github.com/Satishkell/DSA-challenge/tree/master/0075-sort-colors) |
 | [0229-majority-element-ii](https://github.com/Satishkell/DSA-challenge/tree/master/0229-majority-element-ii) |
+| [0645-set-mismatch](https://github.com/Satishkell/DSA-challenge/tree/master/0645-set-mismatch) |
 ## Quicksort
 |  |
 | ------- |
@@ -38,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/Satishkell/DSA-challenge/tree/master/0229-majority-element-ii) |
+| [0645-set-mismatch](https://github.com/Satishkell/DSA-challenge/tree/master/0645-set-mismatch) |
 ## Counting
 |  |
 | ------- |
@@ -46,4 +49,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/Satishkell/DSA-challenge/tree/master/0229-majority-element-ii) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0645-set-mismatch](https://github.com/Satishkell/DSA-challenge/tree/master/0645-set-mismatch) |
 <!---LeetCode Topics End-->
